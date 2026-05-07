@@ -1,0 +1,23 @@
+{
+  "name": "fobino-test",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "test": "node --test tests/*.test.mjs",
+    "phase0:backfill": "node scripts/backfill-phase0-subscriptions.mjs",
+    "phase6:backfill-post-rankings": "node scripts/backfill-post-rankings.mjs"
+  },
+  "dependencies": {
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "express": "latest",
+    "mongoose": "latest",
+    "multer": "latest",
+    "cloudinary": "latest"
+  }
+}
